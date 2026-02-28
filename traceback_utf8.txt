@@ -1,0 +1,259 @@
+﻿docker : 2026-02-28 11:21:41.391 | WARNING  | 
+philoagents.infrastructure.opik_utils:configure:38 - COMET_API_KEY and 
+COMET_PROJECT are not set. Set them to enable prompt monitoring with Opik 
+(powered by Comet ML).
+At line:1 char:1
++ docker exec -i philoagents-api /app/.venv/bin/python -c "
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-02-28 11:2...d by Comet  
+   ML).:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+USER_AGENT environment variable not set, consider setting it to identify 
+your requests.
+OPIK: ========================
+The workspace and API key must be specified to log data to 
+https://www.comet.com/opik.
+You can use `opik configure` CLI command to configure your environment for 
+logging.
+See the configuration details in the docs: 
+https://www.comet.com/docs/opik/tracing/sdk_configuration.
+==============================
+
+2026-02-28 11:21:43.289 | WARNING  | 
+philoagents.domain.prompts:__init__:12 - Can't use Opik to version the 
+prompt (probably due to missing or invalid credentials). Falling back to 
+local prompt. The prompt is not versioned, but it's still usable.
+2026-02-28 11:21:43.536 | WARNING  | 
+philoagents.domain.prompts:__init__:12 - Can't use Opik to version the 
+prompt (probably due to missing or invalid credentials). Falling back to 
+local prompt. The prompt is not versioned, but it's still usable.
+2026-02-28 11:21:43.777 | WARNING  | 
+philoagents.domain.prompts:__init__:12 - Can't use Opik to version the 
+prompt (probably due to missing or invalid credentials). Falling back to 
+local prompt. The prompt is not versioned, but it's still usable.
+2026-02-28 11:21:44.018 | WARNING  | 
+philoagents.domain.prompts:__init__:12 - Can't use Opik to version the 
+prompt (probably due to missing or invalid credentials). Falling back to 
+local prompt. The prompt is not versioned, but it's still usable.
+2026-02-28 11:21:44.266 | WARNING  | 
+philoagents.domain.prompts:__init__:12 - Can't use Opik to version the 
+prompt (probably due to missing or invalid credentials). Falling back to 
+local prompt. The prompt is not versioned, but it's still usable.
+2026-02-28 11:21:45.570 | INFO     | 
+philoagents.application.rag.retrievers:get_retriever:30 - Initializing 
+retriever | model: sentence-transformers/all-MiniLM-L6-v2 | device: cpu | 
+top_k: 3
+OPIK: ========================
+The workspace and API key must be specified to log data to 
+https://www.comet.com/opik.
+You can use `opik configure` CLI command to configure your environment for 
+logging.
+See the configuration details in the docs: 
+https://www.comet.com/docs/opik/tracing/sdk_configuration.
+==============================
+
+OPIK: Failed to process CreateSpansBatchMessage. Error: status_code: 401, 
+body: {'code': 401, 'message': 'API key should be provided'}
+OPIK: Started logging traces to the "Default Project" project at https://ww
+w.comet.com/opik/default/redirect/projects?name=Default%20Project.
+Traceback (most recent call last):
+  File 
+"/app/.venv/lib/python3.11/site-packages/httpx/_transports/default.py", 
+line 101, in map_httpcore_exceptions
+    yield
+  File 
+"/app/.venv/lib/python3.11/site-packages/httpx/_transports/default.py", 
+line 394, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.11/site-packages/httpcore/_async/connection_
+pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "/app/.venv/lib/python3.11/site-packages/httpcore/_async/connection_
+pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/app/.venv/lib/python3.11/site-packages/httpcore/_async/connection.py", 
+line 103, in handle_async_request
+    return await self._connection.handle_async_request(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/app/.venv/lib/python3.11/site-packages/httpcore/_async/http11.py", line 
+136, in handle_async_request
+    raise exc
+  File 
+"/app/.venv/lib/python3.11/site-packages/httpcore/_async/http11.py", line 
+86, in handle_async_request
+    await self._send_request_headers(**kwargs)
+  File 
+"/app/.venv/lib/python3.11/site-packages/httpcore/_async/http11.py", line 
+144, in _send_request_headers
+    with map_exceptions({h11.LocalProtocolError: LocalProtocolError}):
+  File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/app/.venv/lib/python3.11/site-packages/httpcore/_exceptions.py", 
+line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.LocalProtocolError: Illegal header value b'Bearer '
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/app/.venv/lib/python3.11/site-packages/groq/_base_client.py", 
+line 1565, in _request
+    response = await self._client.send(
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.11/site-packages/httpx/_client.py", line 
+1629, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.11/site-packages/httpx/_client.py", line 
+1657, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.11/site-packages/httpx/_client.py", line 
+1694, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.11/site-packages/httpx/_client.py", line 
+1730, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/app/.venv/lib/python3.11/site-packages/httpx/_transports/default.py", 
+line 393, in handle_async_request
+    with map_httpcore_exceptions():
+  File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File 
+"/app/.venv/lib/python3.11/site-packages/httpx/_transports/default.py", 
+line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.LocalProtocolError: Illegal header value b'Bearer '
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File 
+"/app/philoagents/application/conversation_service/generate_response.py", 
+line 62, in get_response
+    output_state = await graph.ainvoke(
+                   ^^^^^^^^^^^^^^^^^^^^
+  File 
+"/app/.venv/lib/python3.11/site-packages/langgraph/pregel/__init__.py", 
+line 2122, in ainvoke
+    async for chunk in self.astream(
+  File 
+"/app/.venv/lib/python3.11/site-packages/langgraph/pregel/__init__.py", 
+line 2007, in astream
+    async for _ in runner.atick(
+  File 
+"/app/.venv/lib/python3.11/site-packages/langgraph/pregel/runner.py", line 
+444, in atick
+    await arun_with_retry(
+  File 
+"/app/.venv/lib/python3.11/site-packages/langgraph/pregel/retry.py", line 
+128, in arun_with_retry
+    return await task.proc.ainvoke(task.input, config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/app/.venv/lib/python3.11/site-packages/langgraph/utils/runnable.py", 
+line 543, in ainvoke
+    input = await step.ainvoke(input, config, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/app/.venv/lib/python3.11/site-packages/langgraph/utils/runnable.py", 
+line 331, in ainvoke
+    ret = await asyncio.create_task(coro, context=context)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/app/philoagents/application/conversation_service/workflow/nodes.py", 
+line 21, in conversation_node
+    response = await conversation_chain.ainvoke(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.11/site-packages/langchain_core/runnables/ba
+se.py", line 3058, in ainvoke
+    input = await asyncio.create_task(part(), context=context)  # type: 
+ignore
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.11/site-packages/langchain_core/runnables/ba
+se.py", line 5364, in ainvoke
+    return await self.bound.ainvoke(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.11/site-packages/langchain_core/language_mod
+els/chat_models.py", line 305, in ainvoke
+    llm_result = await self.agenerate_prompt(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.11/site-packages/langchain_core/language_mod
+els/chat_models.py", line 870, in agenerate_prompt
+    return await self.agenerate(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.11/site-packages/langchain_core/language_mod
+els/chat_models.py", line 830, in agenerate
+    raise exceptions[0]
+  File "/app/.venv/lib/python3.11/site-packages/langchain_core/language_mod
+els/chat_models.py", line 998, in _agenerate_with_cache
+    result = await self._agenerate(
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/app/.venv/lib/python3.11/site-packages/langchain_groq/chat_models.py", 
+line 501, in _agenerate
+    response = await self.async_client.create(messages=message_dicts, 
+**params)
+               
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.11/site-packages/groq/resources/chat/complet
+ions.py", line 649, in create
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.11/site-packages/groq/_base_client.py", 
+line 1818, in post
+    return await self.request(cast_to, opts, stream=stream, 
+stream_cls=stream_cls)
+           
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.11/site-packages/groq/_base_client.py", 
+line 1526, in request
+    return await self._request(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.11/site-packages/groq/_base_client.py", 
+line 1589, in _request
+    return await self._retry_request(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.11/site-packages/groq/_base_client.py", 
+line 1659, in _retry_request
+    return await self._request(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.11/site-packages/groq/_base_client.py", 
+line 1589, in _request
+    return await self._retry_request(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.11/site-packages/groq/_base_client.py", 
+line 1659, in _retry_request
+    return await self._request(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.11/site-packages/groq/_base_client.py", 
+line 1599, in _request
+    raise APIConnectionError(request=request) from err
+groq.APIConnectionError: Connection error.
+During task with name 'conversation_node' and id 
+'73533e6e-4ba0-ae05-d540-1c86eaa45eda'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<string>", line 7, in main
+  File 
+"/app/philoagents/application/conversation_service/generate_response.py", 
+line 75, in get_response
+    raise RuntimeError(f"Error running conversation workflow: {str(e)}") 
+from e
+RuntimeError: Error running conversation workflow: Connection error.
+OPIK: Failed to process CreateSpansBatchMessage. Error: status_code: 401, 
+body: {'code': 401, 'message': 'API key should be provided'}
+OPIK: Failed to process CreateTraceBatchMessage. Error: status_code: 401, 
+body: {'code': 401, 'message': 'API key should be provided'}
+
+

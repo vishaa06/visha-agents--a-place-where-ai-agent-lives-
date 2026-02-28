@@ -1,0 +1,1715 @@
+﻿
+   FastAPI   Starting production server ≡ƒÜÇ
+ 
+             Searching for package file structure from directories with 
+             __init__.py files
+
+             Importing from /app
+ 
+    module   ≡ƒôü philoagents
+             Γö£ΓöÇΓöÇ ≡ƒÉì __init__.py
+             ΓööΓöÇΓöÇ ≡ƒôü infrastructure
+                 Γö£ΓöÇΓöÇ ≡ƒÉì __init__.py
+                 ΓööΓöÇΓöÇ ≡ƒÉì api.py
+ 
+      code   Importing the FastAPI app object from the module with the following
+             code:
+ 
+             from philoagents.infrastructure.api import app
+ 
+       app   Using import string: philoagents.infrastructure.api:app
+ 
+    server   Server started at http://0.0.0.0:8000
+    server   Documentation at http://0.0.0.0:8000/docs
+ 
+             Logs:
+ 
+      INFO   172.19.0.1:39588 - "GET / HTTP/1.1" 404
+docker : 2026-02-28 
+08:59:16.498 | WARNING 
+ | philoagents.infrastr
+ucture.opik_utils:confi
+gure:38 - 
+COMET_API_KEY and 
+COMET_PROJECT are not 
+set. Set them to 
+enable prompt 
+monitoring with Opik 
+(powered by Comet ML).
+At line:1 char:1
++ docker logs 
+philoagents-api 2>&1 | 
+Out-File -Encoding 
+utf8 latest_log ...
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (2026-02-28 08   
+ :5...d by Comet ML    
+).:String) [], Rem    
+oteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+USER_AGENT environment 
+variable not set, 
+consider setting it to 
+identify your requests.
+OPIK: =================
+=======
+The workspace and API 
+key must be specified 
+to log data to https://
+www.comet.com/opik.
+You can use `opik 
+configure` CLI command 
+to configure your 
+environment for 
+logging.
+See the configuration 
+details in the docs: ht
+tps://www.comet.com/doc
+s/opik/tracing/sdk_conf
+iguration.
+=======================
+=======
+
+2026-02-28 
+08:59:21.563 | WARNING 
+ | philoagents.domain.p
+rompts:__init__:12 - 
+Can't use Opik to 
+version the prompt 
+(probably due to 
+missing or invalid 
+credentials). Falling 
+back to local prompt. 
+The prompt is not 
+versioned, but it's 
+still usable.
+2026-02-28 
+08:59:21.972 | WARNING 
+ | philoagents.domain.p
+rompts:__init__:12 - 
+Can't use Opik to 
+version the prompt 
+(probably due to 
+missing or invalid 
+credentials). Falling 
+back to local prompt. 
+The prompt is not 
+versioned, but it's 
+still usable.
+2026-02-28 
+08:59:22.380 | WARNING 
+ | philoagents.domain.p
+rompts:__init__:12 - 
+Can't use Opik to 
+version the prompt 
+(probably due to 
+missing or invalid 
+credentials). Falling 
+back to local prompt. 
+The prompt is not 
+versioned, but it's 
+still usable.
+2026-02-28 
+08:59:22.723 | WARNING 
+ | philoagents.domain.p
+rompts:__init__:12 - 
+Can't use Opik to 
+version the prompt 
+(probably due to 
+missing or invalid 
+credentials). Falling 
+back to local prompt. 
+The prompt is not 
+versioned, but it's 
+still usable.
+2026-02-28 
+08:59:23.193 | WARNING 
+ | philoagents.domain.p
+rompts:__init__:12 - 
+Can't use Opik to 
+version the prompt 
+(probably due to 
+missing or invalid 
+credentials). Falling 
+back to local prompt. 
+The prompt is not 
+versioned, but it's 
+still usable.
+2026-02-28 
+08:59:24.590 | INFO    
+ | philoagents.applicat
+ion.rag.retrievers:get_
+retriever:30 - 
+Initializing retriever 
+| model: sentence-trans
+formers/all-MiniLM-L6-v
+2 | device: cpu | 
+top_k: 3
+2026-02-28 
+08:59:49.375 | WARNING 
+ | philoagents.infrastr
+ucture.opik_utils:confi
+gure:38 - 
+COMET_API_KEY and 
+COMET_PROJECT are not 
+set. Set them to 
+enable prompt 
+monitoring with Opik 
+(powered by Comet ML).
+      INFO   Started 
+server process [1]
+      INFO   Waiting 
+for application 
+startup.
+      INFO   
+Application startup 
+complete.
+      INFO   Uvicorn 
+running on 
+http://0.0.0.0:8000 
+(Press CTRL+C to quit)
+      INFO   
+('172.19.0.1', 54554) 
+- "WebSocket /ws/chat"
+      INFO   
+connection open
+OPIK: =================
+=======
+The workspace and API 
+key must be specified 
+to log data to https://
+www.comet.com/opik.
+You can use `opik 
+configure` CLI command 
+to configure your 
+environment for 
+logging.
+See the configuration 
+details in the docs: ht
+tps://www.comet.com/doc
+s/opik/tracing/sdk_conf
+iguration.
+=======================
+=======
+
+OPIK: Failed to 
+process CreateSpansBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: Started logging 
+traces to the "Default 
+Project" project at htt
+ps://www.comet.com/opik
+/default/redirect/proje
+cts?name=Default%20Proj
+ect.
+OPIK: =================
+=======
+The workspace and API 
+key must be specified 
+to log data to https://
+www.comet.com/opik.
+You can use `opik 
+configure` CLI command 
+to configure your 
+environment for 
+logging.
+See the configuration 
+details in the docs: ht
+tps://www.comet.com/doc
+s/opik/tracing/sdk_conf
+iguration.
+=======================
+=======
+
+OPIK: Failed to 
+process CreateSpansBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: Failed to 
+process CreateTraceBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: =================
+=======
+The workspace and API 
+key must be specified 
+to log data to https://
+www.comet.com/opik.
+
+
+
+
+
+
+
+You can use `opik 
+configure` CLI command 
+to configure your 
+environment for 
+logging.
+See the configuration 
+details in the docs: ht
+tps://www.comet.com/doc
+s/opik/tracing/sdk_conf
+iguration.
+=======================
+=======
+
+OPIK: Started logging 
+traces to the "Default 
+Project" project at htt
+ps://www.comet.com/opik
+/default/redirect/proje
+cts?name=Default%20Proj
+ect.
+OPIK: =================
+=======
+The workspace and API 
+key must be specified 
+to log data to https://
+www.comet.com/opik.
+You can use `opik 
+configure` CLI command 
+to configure your 
+environment for 
+logging.
+See the configuration 
+details in the docs: ht
+tps://www.comet.com/doc
+s/opik/tracing/sdk_conf
+iguration.
+=======================
+=======
+
+OPIK: Failed to 
+process CreateSpansBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: =================
+=======
+The workspace and API 
+key must be specified 
+to log data to https://
+www.comet.com/opik.
+You can use `opik 
+configure` CLI command 
+to configure your 
+environment for 
+logging.
+See the configuration 
+details in the docs: ht
+tps://www.comet.com/doc
+s/opik/tracing/sdk_conf
+iguration.
+=======================
+=======
+
+OPIK: Failed to 
+process CreateTraceBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: Failed to 
+process CreateSpansBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: Started logging 
+traces to the "Default 
+Project" project at htt
+ps://www.comet.com/opik
+/default/redirect/proje
+cts?name=Default%20Proj
+ect.
+OPIK: =================
+=======
+The workspace and API 
+key must be specified 
+to log data to https://
+www.comet.com/opik.
+You can use `opik 
+configure` CLI command 
+to configure your 
+environment for 
+logging.
+See the configuration 
+details in the docs: ht
+tps://www.comet.com/doc
+s/opik/tracing/sdk_conf
+iguration.
+=======================
+=======
+
+OPIK: =================
+=======
+The workspace and API 
+key must be specified 
+to log data to https://
+www.comet.com/opik.
+You can use `opik 
+configure` CLI command 
+to configure your 
+environment for 
+logging.
+See the configuration 
+details in the docs: ht
+tps://www.comet.com/doc
+s/opik/tracing/sdk_conf
+iguration.
+=======================
+=======
+
+OPIK: Failed to 
+process CreateSpansBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: Failed to 
+process CreateTraceBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: Started logging 
+traces to the "Default 
+Project" project at htt
+ps://www.comet.com/opik
+/default/redirect/proje
+cts?name=Default%20Proj
+ect.
+OPIK: =================
+=======
+The workspace and API 
+key must be specified 
+to log data to https://
+www.comet.com/opik.
+You can use `opik 
+configure` CLI command 
+to configure your 
+environment for 
+logging.
+See the configuration 
+details in the docs: ht
+tps://www.comet.com/doc
+s/opik/tracing/sdk_conf
+iguration.
+=======================
+=======
+
+OPIK: Failed to 
+process CreateSpansBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: Failed to 
+process CreateSpansBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: Failed to 
+process CreateSpansBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: Failed to 
+process CreateTraceBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+
+      INFO   
+connection closed
+      INFO   
+('172.19.0.1', 48428) 
+- "WebSocket /ws/chat"
+      INFO   
+connection open
+OPIK: =================
+=======
+The workspace and API 
+key must be specified 
+to log data to https://
+www.comet.com/opik.
+You can use `opik 
+configure` CLI command 
+to configure your 
+environment for 
+logging.
+See the configuration 
+details in the docs: ht
+tps://www.comet.com/doc
+s/opik/tracing/sdk_conf
+iguration.
+=======================
+=======
+
+OPIK: Failed to 
+process CreateSpansBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: Started logging 
+traces to the "Default 
+Project" project at htt
+ps://www.comet.com/opik
+/default/redirect/proje
+cts?name=Default%20Proj
+ect.
+OPIK: =================
+=======
+The workspace and API 
+key must be specified 
+to log data to https://
+www.comet.com/opik.
+You can use `opik 
+configure` CLI command 
+to configure your 
+environment for 
+logging.
+See the configuration 
+details in the docs: ht
+tps://www.comet.com/doc
+s/opik/tracing/sdk_conf
+iguration.
+=======================
+=======
+
+OPIK: Failed to 
+process CreateTraceBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: Failed to 
+process CreateSpansBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: =================
+=======
+The workspace and API 
+key must be specified 
+to log data to https://
+www.comet.com/opik.
+You can use `opik 
+configure` CLI command 
+to configure your 
+environment for 
+logging.
+See the configuration 
+details in the docs: ht
+tps://www.comet.com/doc
+s/opik/tracing/sdk_conf
+iguration.
+=======================
+=======
+
+
+
+
+
+
+OPIK: Started logging 
+traces to the "Default 
+Project" project at htt
+ps://www.comet.com/opik
+/default/redirect/proje
+cts?name=Default%20Proj
+ect.
+OPIK: =================
+=======
+The workspace and API 
+key must be specified 
+to log data to https://
+www.comet.com/opik.
+
+      INFO   172.19.0.1:53088 - "GET /docs HTTP/1.1" 200
+      INFO   172.19.0.1:53088 - "GET /openapi.json HTTP/1.1" 200
+You can use `opik 
+configure` CLI command 
+to configure your 
+environment for 
+logging.
+See the configuration 
+details in the docs: ht
+tps://www.comet.com/doc
+s/opik/tracing/sdk_conf
+iguration.
+=======================
+=======
+
+OPIK: Failed to 
+process CreateSpansBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: Failed to 
+process CreateSpansBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: Failed to 
+process CreateTraceBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+      INFO   
+connection closed
+      INFO   
+('172.19.0.1', 37998) 
+- "WebSocket /ws/chat"
+      INFO   
+connection open
+OPIK: =================
+=======
+The workspace and API 
+key must be specified 
+to log data to https://
+www.comet.com/opik.
+You can use `opik 
+configure` CLI command 
+to configure your 
+environment for 
+logging.
+See the configuration 
+details in the docs: ht
+tps://www.comet.com/doc
+s/opik/tracing/sdk_conf
+iguration.
+=======================
+=======
+
+OPIK: Started logging 
+traces to the "Default 
+Project" project at htt
+ps://www.comet.com/opik
+/default/redirect/proje
+cts?name=Default%20Proj
+ect.
+OPIK: =================
+=======
+The workspace and API 
+key must be specified 
+to log data to https://
+www.comet.com/opik.
+You can use `opik 
+configure` CLI command 
+to configure your 
+environment for 
+logging.
+See the configuration 
+details in the docs: ht
+tps://www.comet.com/doc
+s/opik/tracing/sdk_conf
+iguration.
+=======================
+=======
+
+OPIK: Failed to 
+process CreateSpansBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+      INFO   
+connection closed
+OPIK: Failed to 
+process CreateSpansBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: Failed to 
+process CreateTraceBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+      INFO   
+('172.19.0.1', 34610) 
+- "WebSocket /ws/chat"
+      INFO   
+connection open
+OPIK: =================
+=======
+The workspace and API 
+key must be specified 
+to log data to https://
+www.comet.com/opik.
+You can use `opik 
+configure` CLI command 
+to configure your 
+environment for 
+logging.
+See the configuration 
+details in the docs: ht
+tps://www.comet.com/doc
+s/opik/tracing/sdk_conf
+iguration.
+=======================
+=======
+
+OPIK: Started logging 
+traces to the "Default 
+Project" project at htt
+ps://www.comet.com/opik
+/default/redirect/proje
+cts?name=Default%20Proj
+ect.
+OPIK: =================
+=======
+The workspace and API 
+key must be specified 
+to log data to https://
+www.comet.com/opik.
+
+
+
+
+
+
+
+
+
+
+
+
+You can use `opik 
+configure` CLI command 
+to configure your 
+environment for 
+logging.
+See the configuration 
+details in the docs: ht
+tps://www.comet.com/doc
+s/opik/tracing/sdk_conf
+iguration.
+=======================
+=======
+
+OPIK: Failed to 
+process CreateSpansBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: Failed to 
+process CreateTraceBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: =================
+=======
+The workspace and API 
+key must be specified 
+to log data to https://
+www.comet.com/opik.
+You can use `opik 
+configure` CLI command 
+to configure your 
+environment for 
+logging.
+See the configuration 
+details in the docs: ht
+tps://www.comet.com/doc
+s/opik/tracing/sdk_conf
+iguration.
+=======================
+=======
+
+OPIK: Failed to 
+process CreateSpansBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: Started logging 
+traces to the "Default 
+Project" project at htt
+ps://www.comet.com/opik
+/default/redirect/proje
+cts?name=Default%20Proj
+ect.
+OPIK: =================
+=======
+The workspace and API 
+key must be specified 
+to log data to https://
+www.comet.com/opik.
+You can use `opik 
+configure` CLI command 
+to configure your 
+environment for 
+logging.
+See the configuration 
+details in the docs: ht
+tps://www.comet.com/doc
+s/opik/tracing/sdk_conf
+iguration.
+=======================
+=======
+
+OPIK: =================
+=======
+The workspace and API 
+key must be specified 
+to log data to https://
+www.comet.com/opik.
+You can use `opik 
+configure` CLI command 
+to configure your 
+environment for 
+logging.
+See the configuration 
+details in the docs: ht
+tps://www.comet.com/doc
+s/opik/tracing/sdk_conf
+iguration.
+=======================
+=======
+
+OPIK: Failed to 
+process CreateSpansBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: Failed to 
+process CreateSpansBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: Failed to 
+process CreateTraceBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: Started logging 
+traces to the "Default 
+Project" project at htt
+ps://www.comet.com/opik
+/default/redirect/proje
+cts?name=Default%20Proj
+ect.
+OPIK: =================
+=======
+The workspace and API 
+key must be specified 
+to log data to https://
+www.comet.com/opik.
+You can use `opik 
+configure` CLI command 
+to configure your 
+environment for 
+logging.
+See the configuration 
+details in the docs: ht
+tps://www.comet.com/doc
+s/opik/tracing/sdk_conf
+iguration.
+=======================
+=======
+
+OPIK: Failed to 
+process CreateSpansBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: Failed to 
+process CreateTraceBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: Failed to 
+process CreateSpansBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: =================
+=======
+The workspace and API 
+key must be specified 
+to log data to https://
+www.comet.com/opik.
+You can use `opik 
+configure` CLI command 
+to configure your 
+environment for 
+logging.
+See the configuration 
+details in the docs: ht
+tps://www.comet.com/doc
+s/opik/tracing/sdk_conf
+iguration.
+=======================
+=======
+
+OPIK: Failed to 
+process CreateSpansBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: Started logging 
+traces to the "Default 
+Project" project at htt
+ps://www.comet.com/opik
+/default/redirect/proje
+cts?name=Default%20Proj
+ect.
+OPIK: =================
+=======
+The workspace and API 
+key must be specified 
+to log data to https://
+www.comet.com/opik.
+You can use `opik 
+configure` CLI command 
+to configure your 
+environment for 
+logging.
+See the configuration 
+details in the docs: ht
+tps://www.comet.com/doc
+s/opik/tracing/sdk_conf
+iguration.
+=======================
+=======
+
+      INFO   
+connection closed
+OPIK: Failed to 
+process CreateSpansBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: Failed to 
+process CreateTraceBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+      INFO   
+('172.19.0.1', 40948) 
+- "WebSocket /ws/chat"
+      INFO   
+connection open
+OPIK: =================
+=======
+The workspace and API 
+key must be specified 
+to log data to https://
+www.comet.com/opik.
+You can use `opik 
+configure` CLI command 
+to configure your 
+environment for 
+logging.
+See the configuration 
+details in the docs: ht
+tps://www.comet.com/doc
+s/opik/tracing/sdk_conf
+iguration.
+=======================
+=======
+
+OPIK: Started logging 
+traces to the "Default 
+Project" project at htt
+ps://www.comet.com/opik
+/default/redirect/proje
+cts?name=Default%20Proj
+ect.
+OPIK: =================
+=======
+The workspace and API 
+key must be specified 
+to log data to https://
+www.comet.com/opik.
+You can use `opik 
+configure` CLI command 
+to configure your 
+environment for 
+logging.
+See the configuration 
+details in the docs: ht
+tps://www.comet.com/doc
+s/opik/tracing/sdk_conf
+iguration.
+=======================
+=======
+
+
+
+
+
+   FastAPI   Starting production server ≡ƒÜÇ
+ 
+             Searching for package file structure from directories with 
+             __init__.py files
+
+OPIK: =================
+=======
+The workspace and API 
+key must be specified 
+to log data to https://
+www.comet.com/opik.
+You can use `opik 
+configure` CLI command 
+to configure your 
+environment for 
+logging.
+See the configuration 
+details in the docs: ht
+tps://www.comet.com/doc
+s/opik/tracing/sdk_conf
+iguration.
+=======================
+=======
+
+OPIK: Failed to 
+process CreateSpansBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: Failed to 
+process CreateSpansBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: Failed to 
+process CreateTraceBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: Started logging 
+traces to the "Default 
+Project" project at htt
+ps://www.comet.com/opik
+/default/redirect/proje
+cts?name=Default%20Proj
+ect.
+OPIK: =================
+=======
+The workspace and API 
+key must be specified 
+to log data to https://
+www.comet.com/opik.
+You can use `opik 
+configure` CLI command 
+to configure your 
+environment for 
+logging.
+See the configuration 
+details in the docs: ht
+tps://www.comet.com/doc
+s/opik/tracing/sdk_conf
+iguration.
+=======================
+=======
+
+OPIK: Failed to 
+process CreateSpansBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: Failed to 
+process CreateTraceBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: Failed to 
+process CreateSpansBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+      INFO   
+connection closed
+      INFO   
+('172.19.0.1', 51126) 
+- "WebSocket /ws/chat"
+      INFO   
+connection open
+OPIK: =================
+=======
+The workspace and API 
+key must be specified 
+to log data to https://
+www.comet.com/opik.
+You can use `opik 
+configure` CLI command 
+to configure your 
+environment for 
+logging.
+See the configuration 
+details in the docs: ht
+tps://www.comet.com/doc
+s/opik/tracing/sdk_conf
+iguration.
+=======================
+=======
+
+OPIK: Started logging 
+traces to the "Default 
+Project" project at htt
+ps://www.comet.com/opik
+/default/redirect/proje
+cts?name=Default%20Proj
+ect.
+OPIK: =================
+=======
+The workspace and API 
+key must be specified 
+to log data to https://
+www.comet.com/opik.
+You can use `opik 
+configure` CLI command 
+to configure your 
+environment for 
+logging.
+See the configuration 
+details in the docs: ht
+tps://www.comet.com/doc
+s/opik/tracing/sdk_conf
+iguration.
+=======================
+=======
+
+OPIK: Failed to 
+process CreateSpansBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: Failed to 
+process CreateTraceBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: Failed to 
+process CreateSpansBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+      INFO   
+connection closed
+      INFO   
+('172.19.0.1', 45152) 
+- "WebSocket /ws/chat"
+      INFO   
+connection open
+OPIK: =================
+=======
+The workspace and API 
+key must be specified 
+to log data to https://
+www.comet.com/opik.
+You can use `opik 
+configure` CLI command 
+to configure your 
+environment for 
+logging.
+See the configuration 
+details in the docs: ht
+tps://www.comet.com/doc
+s/opik/tracing/sdk_conf
+iguration.
+=======================
+=======
+
+             Importing from /app
+ 
+    module   ≡ƒôü philoagents
+             Γö£ΓöÇΓöÇ ≡ƒÉì __init__.py
+             ΓööΓöÇΓöÇ ≡ƒôü infrastructure
+                 Γö£ΓöÇΓöÇ ≡ƒÉì __init__.py
+                 ΓööΓöÇΓöÇ ≡ƒÉì api.py
+ 
+      code   Importing the FastAPI app object from the module with the following
+             code:
+ 
+             from philoagents.infrastructure.api import app
+ 
+       app   Using import string: philoagents.infrastructure.api:app
+ 
+    server   Server started at http://0.0.0.0:8000
+    server   Documentation at http://0.0.0.0:8000/docs
+ 
+             Logs:
+ 
+
+      INFO   
+connection closed
+OPIK: Failed to 
+process CreateSpansBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: Started logging 
+traces to the "Default 
+Project" project at htt
+ps://www.comet.com/opik
+/default/redirect/proje
+cts?name=Default%20Proj
+ect.
+OPIK: =================
+=======
+The workspace and API 
+key must be specified 
+to log data to https://
+www.comet.com/opik.
+You can use `opik 
+configure` CLI command 
+to configure your 
+environment for 
+logging.
+See the configuration 
+details in the docs: ht
+tps://www.comet.com/doc
+s/opik/tracing/sdk_conf
+iguration.
+=======================
+=======
+
+OPIK: Failed to 
+process CreateTraceBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: Failed to 
+process CreateSpansBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+      INFO   Shutting 
+down
+      INFO   Waiting 
+for application 
+shutdown.
+OPIK: =================
+=======
+The workspace and API 
+key must be specified 
+to log data to https://
+www.comet.com/opik.
+You can use `opik 
+configure` CLI command 
+to configure your 
+environment for 
+logging.
+See the configuration 
+details in the docs: ht
+tps://www.comet.com/doc
+s/opik/tracing/sdk_conf
+iguration.
+=======================
+=======
+
+2026-02-28 
+10:07:13.253 | WARNING 
+ | philoagents.infrastr
+ucture.opik_utils:confi
+gure:38 - 
+COMET_API_KEY and 
+COMET_PROJECT are not 
+set. Set them to 
+enable prompt 
+monitoring with Opik 
+(powered by Comet ML).
+USER_AGENT environment 
+variable not set, 
+consider setting it to 
+identify your requests.
+OPIK: =================
+=======
+The workspace and API 
+key must be specified 
+to log data to https://
+www.comet.com/opik.
+You can use `opik 
+configure` CLI command 
+to configure your 
+environment for 
+logging.
+See the configuration 
+details in the docs: ht
+tps://www.comet.com/doc
+s/opik/tracing/sdk_conf
+iguration.
+=======================
+=======
+
+2026-02-28 
+10:07:16.688 | WARNING 
+ | philoagents.domain.p
+rompts:__init__:12 - 
+Can't use Opik to 
+version the prompt 
+(probably due to 
+missing or invalid 
+credentials). Falling 
+back to local prompt. 
+The prompt is not 
+versioned, but it's 
+still usable.
+2026-02-28 
+10:07:17.091 | WARNING 
+ | philoagents.domain.p
+rompts:__init__:12 - 
+Can't use Opik to 
+version the prompt 
+(probably due to 
+missing or invalid 
+credentials). Falling 
+back to local prompt. 
+The prompt is not 
+versioned, but it's 
+still usable.
+2026-02-28 
+10:07:17.459 | WARNING 
+ | philoagents.domain.p
+rompts:__init__:12 - 
+Can't use Opik to 
+version the prompt 
+(probably due to 
+missing or invalid 
+credentials). Falling 
+back to local prompt. 
+The prompt is not 
+versioned, but it's 
+still usable.
+2026-02-28 
+10:07:17.808 | WARNING 
+ | philoagents.domain.p
+rompts:__init__:12 - 
+Can't use Opik to 
+version the prompt 
+(probably due to 
+missing or invalid 
+credentials). Falling 
+back to local prompt. 
+The prompt is not 
+versioned, but it's 
+still usable.
+2026-02-28 
+10:07:18.218 | WARNING 
+ | philoagents.domain.p
+rompts:__init__:12 - 
+Can't use Opik to 
+version the prompt 
+(probably due to 
+missing or invalid 
+credentials). Falling 
+back to local prompt. 
+The prompt is not 
+versioned, but it's 
+still usable.
+2026-02-28 
+10:07:19.348 | INFO    
+ | philoagents.applicat
+ion.rag.retrievers:get_
+retriever:30 - 
+Initializing retriever 
+| model: sentence-trans
+formers/all-MiniLM-L6-v
+2 | device: cpu | 
+top_k: 3
+2026-02-28 
+10:07:31.956 | WARNING 
+ | philoagents.infrastr
+ucture.opik_utils:confi
+gure:38 - 
+COMET_API_KEY and 
+COMET_PROJECT are not 
+set. Set them to 
+enable prompt 
+monitoring with Opik 
+(powered by Comet ML).
+      INFO   Started 
+server process [1]
+      INFO   Waiting 
+for application 
+startup.
+      INFO   
+Application startup 
+complete.
+      INFO   Uvicorn 
+running on 
+http://0.0.0.0:8000 
+(Press CTRL+C to quit)
+      INFO   
+('172.19.0.1', 42210) 
+- "WebSocket /ws/chat"
+      INFO   
+connection open
+OPIK: =================
+=======
+The workspace and API 
+key must be specified 
+to log data to https://
+www.comet.com/opik.
+You can use `opik 
+configure` CLI command 
+to configure your 
+environment for 
+logging.
+See the configuration 
+details in the docs: ht
+tps://www.comet.com/doc
+s/opik/tracing/sdk_conf
+iguration.
+=======================
+=======
+
+OPIK: Failed to 
+process CreateSpansBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: Started logging 
+traces to the "Default 
+Project" project at htt
+ps://www.comet.com/opik
+/default/redirect/proje
+cts?name=Default%20Proj
+ect.
+OPIK: =================
+=======
+The workspace and API 
+key must be specified 
+to log data to https://
+www.comet.com/opik.
+You can use `opik 
+configure` CLI command 
+to configure your 
+environment for 
+logging.
+See the configuration 
+details in the docs: ht
+tps://www.comet.com/doc
+s/opik/tracing/sdk_conf
+iguration.
+=======================
+=======
+
+OPIK: Failed to 
+process CreateSpansBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: Failed to 
+process CreateTraceBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: =================
+=======
+The workspace and API 
+key must be specified 
+to log data to https://
+www.comet.com/opik.
+You can use `opik 
+configure` CLI command 
+to configure your 
+environment for 
+logging.
+See the configuration 
+details in the docs: ht
+tps://www.comet.com/doc
+s/opik/tracing/sdk_conf
+iguration.
+=======================
+=======
+
+OPIK: Started logging 
+traces to the "Default 
+Project" project at htt
+ps://www.comet.com/opik
+/default/redirect/proje
+cts?name=Default%20Proj
+ect.
+OPIK: =================
+=======
+The workspace and API 
+key must be specified 
+to log data to https://
+www.comet.com/opik.
+You can use `opik 
+configure` CLI command 
+to configure your 
+environment for 
+logging.
+See the configuration 
+details in the docs: ht
+tps://www.comet.com/doc
+s/opik/tracing/sdk_conf
+iguration.
+=======================
+=======
+
+OPIK: Failed to 
+process CreateSpansBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: Failed to 
+process CreateTraceBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: Failed to 
+process CreateSpansBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: =================
+=======
+The workspace and API 
+key must be specified 
+to log data to https://
+www.comet.com/opik.
+You can use `opik 
+configure` CLI command 
+to configure your 
+environment for 
+logging.
+See the configuration 
+details in the docs: ht
+tps://www.comet.com/doc
+s/opik/tracing/sdk_conf
+iguration.
+=======================
+=======
+
+OPIK: Started logging 
+traces to the "Default 
+Project" project at htt
+ps://www.comet.com/opik
+/default/redirect/proje
+cts?name=Default%20Proj
+ect.
+OPIK: =================
+=======
+The workspace and API 
+key must be specified 
+to log data to https://
+www.comet.com/opik.
+You can use `opik 
+configure` CLI command 
+to configure your 
+environment for 
+logging.
+See the configuration 
+details in the docs: ht
+tps://www.comet.com/doc
+s/opik/tracing/sdk_conf
+iguration.
+=======================
+=======
+
+OPIK: Failed to 
+process CreateSpansBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: Failed to 
+process CreateSpansBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: Failed to 
+process CreateTraceBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+      INFO   
+connection closed
+      INFO   
+('172.19.0.1', 50524) 
+- "WebSocket /ws/chat"
+      INFO   
+connection open
+OPIK: =================
+=======
+The workspace and API 
+key must be specified 
+to log data to https://
+www.comet.com/opik.
+You can use `opik 
+configure` CLI command 
+to configure your 
+environment for 
+logging.
+See the configuration 
+details in the docs: ht
+tps://www.comet.com/doc
+s/opik/tracing/sdk_conf
+iguration.
+=======================
+=======
+
+OPIK: Started logging 
+traces to the "Default 
+Project" project at htt
+ps://www.comet.com/opik
+/default/redirect/proje
+cts?name=Default%20Proj
+ect.
+OPIK: =================
+=======
+The workspace and API 
+key must be specified 
+to log data to https://
+www.comet.com/opik.
+You can use `opik 
+configure` CLI command 
+to configure your 
+environment for 
+logging.
+
+
+
+
+
+
+
+
+See the configuration 
+details in the docs: ht
+tps://www.comet.com/doc
+s/opik/tracing/sdk_conf
+iguration.
+=======================
+=======
+
+OPIK: Failed to 
+process CreateSpansBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: Failed to 
+process CreateSpansBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+OPIK: Failed to 
+process CreateTraceBatc
+hMessage. Error: 
+status_code: 401, 
+body: {'code': 401, 
+'message': 'API key 
+should be provided'}
+      INFO   
+connection closed

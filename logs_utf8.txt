@@ -1,0 +1,58 @@
+﻿
+   FastAPI   Starting production server ≡ƒÜÇ
+ 
+             Searching for package file structure from directories with 
+             __init__.py files
+
+             Importing from /app
+ 
+    module   ≡ƒôü philoagents
+             Γö£ΓöÇΓöÇ ≡ƒÉì __init__.py
+             ΓööΓöÇΓöÇ ≡ƒôü infrastructure
+                 Γö£ΓöÇΓöÇ ≡ƒÉì __init__.py
+                 ΓööΓöÇΓöÇ ≡ƒÉì api.py
+ 
+      code   Importing the FastAPI app object from the module with the following
+             code:
+ 
+             from philoagents.infrastructure.api import app
+ 
+       app   Using import string: philoagents.infrastructure.api:app
+ 
+    server   Server started at http://0.0.0.0:8000
+    server   Documentation at http://0.0.0.0:8000/docs
+ 
+             Logs:
+ 
+      INFO   172.19.0.1:39588 - "GET / HTTP/1.1" 404
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      INFO   172.19.0.1:53088 - "GET /docs HTTP/1.1" 200
+      INFO   172.19.0.1:53088 - "GET /openapi.json HTTP/1.1" 200
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
